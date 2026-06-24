@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Shop</title>
+    <link rel="stylesheet" href="shopStyle.css"/>
+</head>
+<body>
+    <header>
+        <h1>The Simple Shop</h1>
+        <p id="welcome">Welcome back, (username)!</p>
+        <br>
+        <button id="nameReset" type="button">Reset Name</button>
+    </header>
+
+    <hr>
+
+    <nav>
+        <label for="font">Choose a font:</label>
+        <select name="font" id="font">
+            <option value="timesNewRoman">Times New Roman</option>
+            <option value="arial">Arial</option>
+            <option value="roboto">Roboto</option>
+            <option value="comicSans">Comic Sans</option>
+        </select>
+    </nav>
+
+    <hr>
+
+    <main>
+        <section id="products">
+            <h2>Our shop</h2>
+            <ul>
+                <li>
+                    <figure>
+                        <img src="15855-DS-CS01-SM-F00593-1-flatlay-shirt-3266x5286.jpg"
+                        alt="Cotton Semi-spread Collar Shirt">
+                    </figure>
+                    <h3>Cotton Semi-spread Collar Shirt</h3>
+                    <p>$75</p>
+                    <button class="addToCart">Add to Cart</button>
+                </li>
+                <li>
+                    <figure>
+                        <img src="15865-DS-CK03-SM-F00303-1-flatlay-shirt-3266x5286.jpg"
+                        alt="Navy-stripe Oxford Shirt">
+                    </figure>
+                    <h3>Navy-stripe Oxford Shirt</h3>
+                    <p>$75</p>
+                    <button class="addToCart">Add to Cart</button>
+                </li>
+                <li>
+                    <figure>
+                        <img src="11396-- 25-model-1633x2643.jpg"
+                        alt="Black Wool Dinner Jacket">
+                    </figure>
+                    <h3>Black Wool Dinner Jacket</h3>
+                    <p>$375</p>
+                    <button class="addToCart">Add to Cart</button>
+                </li>
+                <li>
+                    <figure>
+                        <img src="15024-SU-EDB1-86-model-1633x2643.jpg"
+                        alt="Black Wool Double-breasted Blazer">
+                    </figure>
+                    <h3>Black Wool Double-breasted Blazer</h3>
+                    <p>$250</p>
+                    <button class="addToCart">Add to Cart</button>
+                </li>
+                <li>
+                    <figure>
+                        <img src="15923-SC-DB42-505-model-1633x2643.jpg"
+                        alt="Navy Single-breasted Wool Blazer">
+                    </figure>
+                    <h3>Navy Single-breasted Wool Blazer</h3>
+                    <p>$220</p>
+                    <button class="addToCart">Add to Cart</button>
+                </li>
+                <li>
+                    <figure>
+                        <img src="16938-SU-NDB2-8627-model-3266x5286.jpg"
+                        alt="Black Relaxed Wool Trousers">
+                    </figure>
+                    <h3>Black Relaxed Wool Trousers</h3>
+                    <p>$200</p>
+                    <button class="addToCart">Add to Cart</button>
+                </li>
+                <li>
+                    <figure>
+                        <img src="15785-CH-STN1-SM-F00258-1-flatlay-trouser-1633x2643.jpg"
+                        alt="Khaki Relaxed Cotton Chino Pant">
+                    </figure>
+                    <h3>Khaki Relaxed Cotton Chino Pant</h3>
+                    <p>$85</p>
+                    <button class="addToCart">Add to Cart</button>
+                </li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <section id="yourCart">
+            <h2>Your Cart</h2>
+            <ul id="cartList"></ul>
+            <h3 id="total">Total cost:</h3>
+            <button id="clearCart" type="button">Clear Cart</button>
+        </section>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>Please note: we use cached images and styles to optimize page loading.</p>
+    </footer>
+
+    <script type="text/javascript" src="shopData.js"></script>
+</body>
+</html>

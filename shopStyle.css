@@ -1,0 +1,30 @@
+/* Declare CSS variable */
+:root { --site-font: system-ui, sans-serif; }
+/* Applies --site-font to entire document */
+html { font-family: var(--site-font); }
+
+/* Define class rules for --site-font */
+.font-timesNewRoman { --site-font: "Times New Roman", Times, serif; }
+.font-arial        { --site-font: Arial, "Helvetica Neue", Helvetica, sans-serif; }
+.font-roboto       { --site-font: "Roboto", system-ui, sans-serif; }
+.font-comicSans    { --site-font: "Comic Sans MS", "Comic Sans", cursive; }
+
+body {
+    margin: 3vw;
+}
+
+nav {
+    margin: 2vw;
+    margin-left: 4vw;
+    margin-right: 4vw;
+}
+
+section {
+    margin: 2vw;
+    margin-left: 4vw;
+    margin-right: 4vw;
+}
+
+img {
+    width: 200px;
+}
